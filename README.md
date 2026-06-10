@@ -11,5 +11,3 @@ I'm learning some stuffs about coding
 
 ---
 [![](https://komarev.com/ghpvc/?username=erickym&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
